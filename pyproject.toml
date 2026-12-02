@@ -6,7 +6,7 @@ license = "MIT"
 license-files = ["LICENSE"]
 dependencies = [
     "fastapi>=0.141,<0.142",
-    "httpx>=0.28,<0.29",
+    "httpx>=0.28,<0.30",
     "pydantic>=2.13,<3",
     "uvicorn[standard]>=0.53,<0.54",
 ]
